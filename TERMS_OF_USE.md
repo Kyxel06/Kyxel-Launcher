@@ -37,5 +37,5 @@ Features may change during development. Third-party service outages, API restric
 ## 9. Contact
 
 **Project:** Kyxel Launcher  
-**Developer:** TzJef  
-**Repository:** https://github.com/TzJef/Kyxel-Launcher
+**Developer:** Kyxel06
+**Repository:** https://github.com/Kyxel06/Kyxel-Launcher
