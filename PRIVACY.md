@@ -57,5 +57,5 @@ Users can disconnect their Microsoft account from the launcher. They may also re
 This policy may be updated when the application or its data practices change.
 
 **Project:** Kyxel Launcher  
-**Developer:** TzJef  
+**Developer:** Kyxel06 
 **Repository:** https://github.com/TzJef/Kyxel-Launcher
