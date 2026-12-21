@@ -4,100 +4,58 @@
 
 ## 1. Introduction
 
-Kyxel Launcher is an independent Minecraft Java Edition launcher for Windows 10 and Windows 11.
+Kyxel Launcher is an independent Minecraft Java Edition launcher for Windows 10 and Windows 11. User privacy is a priority. The application is designed not to collect personal usage data or track users.
 
-User privacy is a priority. Kyxel Launcher is designed not to collect personal usage data or track its users.
+## 2. Data Collection and Telemetry
 
-## 2. Data Collection
-
-Kyxel Launcher does not intentionally collect or transmit:
-
-- Usage statistics.
-- Analytics or telemetry.
-- Browsing activity.
-- User behavior.
-- Personal profiles for tracking.
-- Advertising identifiers.
-- Location information.
-
-No analytics or tracking services are intentionally integrated into the application.
+Kyxel Launcher does not intentionally collect or transmit usage analytics, telemetry, browsing activity, behavioral profiles, advertising identifiers or location information for tracking. No analytics or advertising tracking service is intentionally integrated.
 
 ## 3. Microsoft Authentication
 
-Kyxel Launcher uses Microsoft authentication to support account verification and Minecraft Java Edition access.
+Kyxel Launcher uses Microsoft authentication and may communicate with Xbox Live and Minecraft Services to verify access to Minecraft Java Edition. The launcher does not ask users to enter their Microsoft password into the application. Authentication is performed through Microsoft's sign-in flow.
 
-- Microsoft passwords are never requested or stored by Kyxel Launcher.
-- Authentication tokens are handled locally.
-- Authentication data is stored using secure Windows storage where supported.
-- Authentication is used only for the functionality required to access Minecraft services.
+Authentication tokens and cache data are intended to be stored locally using Electron `safeStorage` when the operating system provides secure storage. If secure storage is unavailable, the application should not store sensitive credentials.
 
-Microsoft processes authentication information according to its own privacy policy.
+Microsoft and Xbox process information according to their own privacy terms.
 
-## 4. Local Storage
+## 4. Local Data
 
-The application may store the following information locally:
-
-- Microsoft authentication tokens.
-- Minecraft launcher profiles.
-- Game configuration files.
-- Installed mods and modpacks.
-- CurseForge API credentials.
+Depending on features used, Kyxel Launcher may store locally:
+- Authentication cache and Minecraft session tokens.
+- Minecraft profiles and game configuration.
+- Installed mods and imported files.
 - User preferences.
+- A user-provided CurseForge API key.
 
-Sensitive credentials are intended to be protected using Windows secure storage.
-
-This information is not intentionally transmitted to Kyxel Launcher developers.
+This information is used to provide launcher functionality. It is not intentionally sent to the project developer.
 
 ## 5. Third-Party Services
 
-Kyxel Launcher may communicate with the following services when users access their functionality:
-
-- Microsoft Authentication Services.
+When users request related functionality, the application may contact:
+- Microsoft identity services.
 - Xbox Live and Minecraft Services.
+- Mojang-hosted Minecraft version and asset services.
 - Modrinth.
 - CurseForge.
-- Official Minecraft version and asset services.
 
-These services may process technical information required to provide their functionality. Their own privacy policies apply.
-
-Kyxel Launcher does not control the independent data practices of these providers.
+Those providers may receive technical request information, such as IP address and request metadata, as part of providing their services. Their own privacy policies apply.
 
 ## 6. API Credentials
 
-CurseForge API credentials are provided by the user and are intended to be stored locally using secure Windows storage.
-
-Modrinth public API access does not require users to provide a private API key for standard public catalog searches.
+A CurseForge API key is supplied by the user and is intended to be stored locally using Electron `safeStorage`. Users should not share the key or publish it in the repository. Modrinth public catalog searches do not require a private API key.
 
 ## 7. Data Sharing
 
-Kyxel Launcher does not sell, rent, or share user information for advertising or analytics purposes.
-
-Information is exchanged with third-party services only when necessary for user-requested functionality.
+Kyxel Launcher does not sell user information or share it for advertising or analytics. Requests to third-party services occur when needed for a feature the user invokes.
 
 ## 8. Data Deletion
 
-Users can disconnect their Microsoft account and remove locally stored launcher information.
+Users can disconnect their Microsoft account from the launcher. They may also remove local application data from the application's user-data directory. Uninstalling the application may not automatically delete that directory. Data retained by third-party providers is governed by those providers' policies.
 
-Uninstalling the application does not necessarily remove all user data. Users may need to remove the application's local data directory separately.
+## 9. Changes and Contact
 
-Data retained by Microsoft or other third-party providers is subject to their respective policies.
-
-## 9. Children's Privacy
-
-Kyxel Launcher does not intentionally collect personal information from children.
-
-Users must comply with the applicable Microsoft, Xbox and Minecraft account requirements.
-
-## 10. Changes to This Policy
-
-This policy may be updated when application functionality or privacy practices change.
-
-Updates will be published in the official GitHub repository.
-
-## 11. Contact
+This policy may be updated when the application or its data practices change.
 
 **Project:** Kyxel Launcher  
 **Developer:** TzJef  
-**GitHub:** https://github.com/TzJef/Kyxel-Launcher
-
-For privacy-related questions, users may open an issue in the project repository.
+**Repository:** https://github.com/TzJef/Kyxel-Launcher
