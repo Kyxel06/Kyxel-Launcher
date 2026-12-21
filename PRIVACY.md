@@ -58,4 +58,4 @@ This policy may be updated when the application or its data practices change.
 
 **Project:** Kyxel Launcher  
 **Developer:** Kyxel06 
-**Repository:** https://github.com/TzJef/Kyxel-Launcher
+**Repository:** https://github.com/Kyxel06/Kyxel-Launcher
