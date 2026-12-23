@@ -4,8 +4,6 @@
 
 Kyxel Launcher is an Electron desktop project with a cyberpunk-inspired interface. Its current source includes Microsoft sign-in flow scaffolding, Minecraft account verification requests, a Minecraft version catalog, local profiles, and mod search integrations.
 
-> **Development status:** this project is under active development. The current release is not a complete replacement for the official Minecraft Launcher. Microsoft/Xbox/Minecraft service access for this AppID has not yet been approved, and Fabric/Forge installation and complete modpack import are not implemented.
-
 ## Current implementation
 
 - Electron desktop application for Windows.
